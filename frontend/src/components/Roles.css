@@ -1,0 +1,364 @@
+/* ── Roles Page ─────────────────────────────────────────────────────────────── */
+.rp-page {
+    padding: 24px 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    height: 100%;
+    overflow-y: auto;
+    box-sizing: border-box;
+    background: #f4f6f9;
+}
+
+/* ── Page header ─────────────────────────────────────────────────────────────── */
+.rp-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.rp-header-left {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.rp-header-sub {
+    font-size: 10px;
+    font-weight: 700;
+    color: #8a94a6;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.rp-header-title {
+    font-size: 22px;
+    font-weight: 800;
+    color: #1a1a2e;
+}
+
+.rp-stats {
+    display: flex;
+    gap: 12px;
+}
+
+.rp-stat-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-width: 72px;
+    padding: 10px 18px;
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+}
+
+.rp-stat-num {
+    font-size: 22px;
+    font-weight: 800;
+    color: #1a1a2e;
+    line-height: 1;
+}
+
+.rp-stat-label {
+    font-size: 11px;
+    color: #8a94a6;
+    margin-top: 2px;
+}
+
+/* ── Cards ───────────────────────────────────────────────────────────────────── */
+.rp-card {
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 18px 20px;
+    box-shadow: 0 1px 6px rgba(0,0,0,0.05);
+}
+
+.rp-full {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.rp-row-2col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+/* ── Card header ─────────────────────────────────────────────────────────────── */
+.rp-card-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 14px;
+}
+
+.rp-card-icon {
+    width: 28px;
+    height: 28px;
+    border-radius: 7px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    font-weight: 800;
+    color: #fff;
+}
+
+.rp-card-icon.role-icon { background: #6366f1; }
+.rp-card-icon.menu-icon { background: #10b981; }
+
+.rp-card-title {
+    font-size: 14px;
+    font-weight: 700;
+    color: #1a1a2e;
+}
+
+/* ── Card body ───────────────────────────────────────────────────────────────── */
+.rp-card-body {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+/* ── Input ───────────────────────────────────────────────────────────────────── */
+.rp-input {
+    flex: 1;
+    height: 38px;
+    padding: 0 12px;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    font-size: 13px;
+    color: #1a1a2e;
+    background: #f8fafc;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.rp-input:focus {
+    border-color: #6366f1;
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.12);
+    background: #fff;
+}
+
+.rp-input::placeholder { color: #b0b8c8; font-size: 12.5px; }
+
+/* ── Buttons ─────────────────────────────────────────────────────────────────── */
+.rp-btn {
+    height: 38px;
+    padding: 0 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: filter 0.15s, transform 0.12s, box-shadow 0.15s;
+}
+
+.rp-btn:active { transform: scale(0.96); }
+
+.rp-btn-green {
+    background: #22c55e;
+    color: #fff;
+    box-shadow: 0 2px 8px rgba(34, 197, 94, 0.30);
+}
+
+.rp-btn-green:hover {
+    filter: brightness(1.08);
+    box-shadow: 0 4px 14px rgba(34, 197, 94, 0.40);
+}
+
+.rp-btn-outline {
+    background: #fff;
+    color: #6366f1;
+    border: 1.5px solid #6366f1;
+    box-shadow: none;
+}
+
+.rp-btn-outline:hover {
+    background: #f0f0ff;
+}
+
+/* ── Permissions header ──────────────────────────────────────────────────────── */
+.rp-perm-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    margin-bottom: 16px;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+/* ── Role select ─────────────────────────────────────────────────────────────── */
+.rp-select {
+    height: 38px;
+    padding: 0 32px 0 12px;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    font-size: 13px;
+    color: #1a1a2e;
+    background: #f8fafc;
+    cursor: pointer;
+    outline: none;
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%236366f1' stroke-width='2' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 10px center;
+    min-width: 160px;
+    transition: border-color 0.2s;
+}
+
+.rp-select:focus { border-color: #6366f1; }
+
+/* ── Menu grid ───────────────────────────────────────────────────────────────── */
+.rp-menu-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+.rp-menu-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.rp-menu-cell {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 14px;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 500;
+    color: #1a1a2e;
+    cursor: pointer;
+    user-select: none;
+    background: #f8fafc;
+    transition: background 0.15s, border-color 0.15s;
+}
+
+.rp-menu-cell:hover { background: #f0f0ff; border-color: #c7d2fe; }
+
+.rp-menu-cell.checked {
+    background: #eef2ff;
+    border-color: #a5b4fc;
+}
+
+.rp-menu-cell input[type='checkbox'] {
+    width: 16px;
+    height: 16px;
+    accent-color: #6366f1;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.rp-menu-dot {
+    display: none; /* reserved for icon if needed */
+}
+
+.rp-menu-cell-empty {
+    background: transparent;
+    border: none;
+    pointer-events: none;
+}
+
+/* ── Permissions footer ──────────────────────────────────────────────────────── */
+.rp-perm-footer {
+    display: flex;
+    justify-content: flex-end;
+    padding-top: 12px;
+    border-top: 1px solid #e2e8f0;
+}
+
+/* ── Users table ─────────────────────────────────────────────────────────────── */
+.rp-table-wrap {
+    overflow-x: auto;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+}
+
+.rp-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+
+.rp-table thead tr {
+    background: #f8fafc;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.rp-table thead th {
+    padding: 10px 16px;
+    text-align: left;
+    font-size: 11px;
+    font-weight: 700;
+    color: #8a94a6;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.rp-table tbody tr {
+    border-bottom: 1px solid #f1f5f9;
+    transition: background 0.12s;
+}
+
+.rp-table tbody tr:last-child { border-bottom: none; }
+.rp-table tbody tr:hover { background: #f8fafc; }
+
+.rp-table tbody td {
+    padding: 11px 16px;
+    color: #1a1a2e;
+    vertical-align: middle;
+}
+
+.rp-td-name { font-weight: 600; }
+
+/* ── Role badges ─────────────────────────────────────────────────────────────── */
+.rp-role-badge {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 20px;
+    font-size: 11.5px;
+    font-weight: 700;
+}
+
+.rp-role-badge.role-1 { background: #dbeafe; color: #1d4ed8; }
+.rp-role-badge.role-2 { background: #fce7f3; color: #be185d; }
+.rp-role-badge.role-3 { background: #d1fae5; color: #065f46; }
+
+/* ── Status badges ───────────────────────────────────────────────────────────── */
+.rp-status-badge {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 20px;
+    font-size: 11.5px;
+    font-weight: 700;
+}
+
+.rp-status-badge.active   { background: #d1fae5; color: #065f46; }
+.rp-status-badge.inactive { background: #fee2e2; color: #991b1b; }
+
+/* ── Empty states ────────────────────────────────────────────────────────────── */
+.rp-empty {
+    font-size: 12px;
+    color: #8a94a6;
+    font-style: italic;
+}
+
+.rp-empty-cell {
+    text-align: center;
+    color: #8a94a6;
+    font-style: italic;
+    padding: 24px 0 !important;
+}
